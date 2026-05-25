@@ -18,5 +18,5 @@ clap = { version = "4.5.60", features = ["derive"] }
 rcfg-app = { path = "crates/rcfg-app" }
 rcfg-lang = { path = "crates/rcfg-lang" }
 rcfg-tui = { path = "crates/rcfg-tui" }
-serde_json = "1.0.139"
+serde_json = "1.0.150"
 toml = "1.0.4"
